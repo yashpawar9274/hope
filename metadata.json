@@ -1,0 +1,6 @@
+{
+  "name": "HOPE",
+  "description": "Human conversational AI companion with animated character states, persistent long-term memory, real screen vision, anime voice personality, and integrated smart web browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
